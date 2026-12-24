@@ -1,0 +1,18 @@
+{
+  "name": "mereny-reklam",
+  "version": "1.0.0",
+  "description": "Tek bir işletmenin Meta ve Google reklam raporunu okuyan, metin yazan ve sayfayı kontrol eden 9 basit skill. Gösterim amaçlıdır.",
+  "author": {
+    "name": "Mert Yüksel Andırın, Mereny",
+    "url": "https://mereny.com"
+  },
+  "homepage": "https://github.com/mertandirin/mereny-ads-skills",
+  "repository": "https://github.com/mertandirin/mereny-ads-skills",
+  "license": "MIT",
+  "keywords": [
+    "meta-ads",
+    "google-ads",
+    "reklam",
+    "kobi"
+  ]
+}

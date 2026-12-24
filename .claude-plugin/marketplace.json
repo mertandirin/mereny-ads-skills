@@ -1,0 +1,15 @@
+{
+  "name": "mereny",
+  "description": "Mereny'nin açık kaynak reklam skill'leri",
+  "owner": {
+    "name": "Mert Yüksel Andırın, Mereny",
+    "url": "https://mereny.com"
+  },
+  "plugins": [
+    {
+      "name": "mereny-reklam",
+      "source": "./plugins/mereny-reklam",
+      "description": "Tek bir işletmenin Meta ve Google reklam raporunu okuyan, metin yazan ve sayfayı kontrol eden 9 basit skill. Gösterim amaçlıdır."
+    }
+  ]
+}
